@@ -70,8 +70,10 @@
 
 \title{Some notes on weights}
 \author{Matt Daws}
-\date{September 2024}
+\date{December 2026}
 \maketitle
+
+\tableofcontents
 
 \section{Introduction}
 
@@ -113,11 +115,11 @@ If we work a bit harder, we can ensure that our approximate identity has further
 
 We explore some equivalent conditions for what it means for a normal weight to be semi-finite.
 
-\begin{proposition}
+\begin{proposition}\label{prop:n_to_m}
 Let $\mf n \subseteq M$ be a left ideal, and let $\mf m = \lin \{ x^*y : x,y\in\mf n\}$, which is a $*$-subalgebra of $M$ contained in $\mf n$.  There is a projection $e\in M$ with $Me = \overline{\mf n}^\sigma$ and $eMe = \overline{\mf m}^\sigma$.  As such, $\mf n$ is $\sigma$-weakly dense in $M$ if and only if $\mf m$ is.
 \end{proposition}
 \begin{proof}
-We follow the sketch in \cite[III.1.1.15]{Blackadar_OperatorAlgebrasBook}.  As $\mf n$ is a left ideal, it follows that $\mf m \subseteq \mf n$, and that $\mf m$ is a $*$-algebra.  From \cite[Theorem~I.7.4]{TakesakiI} the set $\{ x\in \mf n_\varphi : x\geq 0, \|x\|<1 \}$ is upward directed and forms a right approximate identity for $\mf n$, say $(a_i)$.
+We follow the sketch in \cite[III.1.1.15]{Blackadar_OperatorAlgebrasBook}.  As $\mf n$ is a left ideal, it follows that $\mf m \subseteq \mf n$, and that $\mf m$ is a $*$-algebra.  From \cite[Theorem~I.7.4]{TakesakiI} the set $\{ x\in \mf n : x\geq 0, \|x\|<1 \}$ is upward directed and forms a right approximate identity for $\mf n$, say $(a_i)$.
 
 We show that $a_i$ converges strongly to a projection $e$ with $\overline{\mf n}^\sigma = Me$.  There are many ways to show this, but here is a simple-minded approach.  Let $M$ act on $H$, and again, we know that $a_i \rightarrow e$ $\sigma$-strongly,\footnote{We have strong convergence, see \cite[Lemma~5.1.4]{KadisonRingroseI} for example.  By replacing $M$ with $M\otimes 1$ acting on $H\otimes\ell^2$, we convert strong convergence to $\sigma$-strong convergence.} where $e \in M^+$ is the upper bound.  For $x\in\mf n$ we have $xe = \lim_i xa_i = x$, the first limit holding strongly, say (the second limit is in norm, of course).  Set $H_0 = \overline\lin\{ x^*\xi : x\in\mf n, \xi\in H \}$.  As $a_i=a_i^*\rightarrow e$ strongly, it follows that $e(H) \subseteq H_0$.  For $x\in\mf n,\xi\in H$ we have $ex^*\xi = (xe)^*\xi = x^*\xi$ and so $e\eta=\eta$ for each $\eta\in H_0$.  Hence $e=e^2$ is an idempotent with image $H_0$.  Now let $\eta\in H_0^\perp, \xi\in H$, so $(e\eta|\xi) = \lim_i (a_i\eta|\xi) = \lim_i (\eta|a_i^*\xi) = 0$ as $a_i^*\xi\in H_0$ for each $i$.  So $e(H_0^\perp) = \{0\}$ and $e$ is the orthogonal projection onto $H_0$.  As $xe=x$ for each $x\in\mf n$, certainly $\mf n \subseteq Me$, and hence $\overline{\mf n}^\sigma \subseteq Me$.  For $x\in M$, we have $xe = \lim_i xa_i \in \overline{\mf n}^\sigma$, as the limit certainly holds in the $\sigma$-weak topology.  So $Me = \overline{\mf n}^\sigma$ as claimed.
 
@@ -361,6 +363,28 @@ Hence $\varphi_l$ and $\varphi_r$ are related in the way we expect, and as $\var
 % In particular, this is all true for $a \in \mf t_\varphi$ the Tomita algebra (that is, $\Lambda(a)$ is in the Tomita algebra associated to the Hilbert algebra $\Lambda(\mf n_\varphi \cap \mf n_\varphi^*)$).  
 
 
+
+
+\section{Traces}
+
+Let $\tau$ be a trace on a von Neumann algebra $M$, see \cite[Section~V.2]{TakesakiI} or \cite[Section~7.13]{StratilaZsido}.  Here $\tau$ is defined to be \emph{semifinite} when, for each $0\not=x\in M^+$ there is $0\not=y\in M^+$ with $y\leq x$ and $\tau(y)<\infty$.  There are some techniques for showing that a trace is semifinite, e.g.\@ \cite[Lemma~2.13]{TakesakiI}, but what interests me is the following from \cite{StratilaZsido} given there without proof.
+
+\begin{lemma}
+Let $\tau$ be a normal semifinite trace on $M$.  For any $x\in M^+$ we have
+\[ \tau(x) = \sup\bigl\{ \tau(y) : 0\leq y\leq x, \tau(y)<\infty \bigr\}. \]
+\end{lemma}
+\begin{proof}
+If $\tau(x)<\infty$ take $x=y$ in the supremum.  Now let $\tau(x)=\infty$, set $P = \{ 0\leq y\leq x : \tau(y)<\infty\}$ with the induced partial order, and suppose towards a contradiction that there is $M>0$ with $\tau(y)\leq M$ for each $y\in P$.  Let $(y_i)_{i\in I}$ be a chain in $P$, and set $y = \sup_i y_i$ which exists as each $y_i\leq x$.  So also $y\leq x$, and as $\tau$ is normal, we have $\tau(y) = \sup_i \tau(y_i) \leq M$.  So $y\in P$ is an upper-bound of the chain.  By Zorn's Lemma there is a maximal element $y_0\in P$.  As $\tau(y_0)<\infty$ we have that $x-y_0\in M^+$ is non-zero, and so as $\tau$ is semifinite, there is a non-zero $y_1\in M^+$ with $y_1 \leq x-y_0$ and $\tau(y_1) <\infty$.  Then $\tau(y_0 + y_1) = \tau(y_0) + \tau(y_1) < \infty$ and $y_0 + y_1 \leq x$, so $y_0 + y_1 \in P$ which contradicts the maximality of $y_0$.  We conclude that no such $M$ can exist, and so $\sup\{ \tau(y) : y\in P \} = \infty$ as required.
+\end{proof}
+
+\begin{lemma}
+A normal trace $\tau$ on $M$ is semifinite if and only if $\mf m_\tau$ is $\sigma$-weakly dense in $M$.
+\end{lemma}
+\begin{proof}
+As $\tau$ is a trace, both $\mf m_\tau$ and $\mf n_\tau$ are ideals, see the discussion around \cite[Lemma~V.2.16]{TakesakiI}.  By Proposition~\ref{prop:n_to_m} there is a central projection $z\in M$ with $Mz = zM$ being both the $\sigma$-weak closure of $\mf n_\tau$, and of $\mf m_\tau$.  Following the proof of \cite[Lemma~V.2.13]{TakesakiI}, we see that $\tau$ is semifinite on $Mz$, and $\tau(x)=\infty$ for any non-zero positive $x\in M(1-z)$.
+
+We now see that $\mf m_\tau$ is $\sigma$-weakly dense if and only if $z=1$ if and only if $\tau$ is a semifinite trace.
+\end{proof}
 
 \bibliographystyle{plain}
 \bibliography{thebib.bib}
