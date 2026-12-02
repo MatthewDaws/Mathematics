@@ -1108,8 +1108,62 @@ Let $A=C[0,1]$ considered as a $C^*$-algebra, so $M_2(A) \cong C([0,1], \mathbb 
 
 For example, set $x(t) = t\sin(1/t)$ for $t>0$, and $x(0)=0$.  Then $x$ is continuous, and $|x(t)| \leq t$ for each $t\in [0,1]$.  However, if $x = ty$ then $y(t) = \sin(1/t)$ for $t>0$ and there is no choice of $y(0)$ making a continuous function.
 
-Hence the result may fail in a $C^*$-algebra.  I wonder if an approximate version might hold?
+Hence the result may fail in a $C^*$-algebra.
 \end{example}
+
+However, we do have the following approximation result.
+
+\begin{theorem}
+Let $A$ be a $C^*$-algebra.  The set
+\[ \Bigl\{ \begin{pmatrix} a & a^{1/2} y b^{1/2} \\
+b^{1/2} y^* a^{1/2} & b \end{pmatrix} : a,b\in A^+, y\in A, \|y\|\leq 1 \Bigr\} \]
+is norm-dense in $M_2(A)^+$.
+\end{theorem}
+\begin{proof}
+Choose a $2\times 2$ positive matrix with entries in $A$,
+\[ \alpha = \begin{pmatrix} a & x \\ x^* & b \end{pmatrix}, \]
+which as remarked above is necessarily self-adjoint, with $a,b\in A^+$.  Suppose that $A\subseteq\mc B(H)$ for some Hilbert space $H$.  By the previous result, there is a contraction $\hat y\in\mc B(H)$ (actually in $A''$) with $x = a^{1/2} \hat y b^{1/2}$.
+
+For $\epsilon>0$ we have that $a+\epsilon$ is positive and invertible.  Hence
+\begin{align*}
+\beta_\epsilon = \begin{pmatrix} (a+\epsilon)^{-1/2} & 0 \\ 0 & (b+\epsilon)^{-1/2} \end{pmatrix}  &
+\begin{pmatrix} a & x \\ x^* & b \end{pmatrix}
+\begin{pmatrix} (a+\epsilon)^{-1/2} & 0 \\ 0 & (b+\epsilon)^{-1/2} \end{pmatrix}  \\
+&= \begin{pmatrix} a(a+\epsilon)^{-1} & (a+\epsilon)^{-1/2}x(b+\epsilon)^{-1/2} \\ (b+\epsilon)^{-1/2}x^*(a+\epsilon)^{-1/2} & b(b+\epsilon)^{-1} \end{pmatrix} \geq 0.
+\end{align*}
+Set $y_\epsilon = (a+\epsilon)^{-1/2}x(b+\epsilon)^{-1/2} \in A$, and notice that $y_\epsilon = (a+\epsilon)^{-1/2} a^{1/2} \hat y b^{1/2} (b+\epsilon)^{-1/2}$ in $\mc B(H)$, so as $\hat y$ is a contraction, and as $\| b^{1/2}(b+\epsilon)^{-1/2}\| \leq 1$ and similarly for $a$, we see that $y_\epsilon$ is a contraction.
+
+We use the continuous functional calculus to make norm estimates. For $t\geq 0$ we have
+\begin{align*}
+\sqrt{t} - \frac{t}{\sqrt{t+1}}
+&= \sqrt\frac{t}{t+1} \bigl( \sqrt{t+1} - \sqrt{t} \bigr)  \\
+&= \sqrt\frac{t}{t+1} \bigl( \sqrt{t+1} - \sqrt{t} \bigr)\bigl( \sqrt{t+1} + \sqrt{t} \bigr) \frac{1}{\sqrt{t+1} + \sqrt{t}}   \\
+&= \sqrt\frac{t}{t+1} \frac{1}{\sqrt{t+1} + \sqrt{t}}
+\leq 1.
+\end{align*}
+Multiply $t$ by $1/\epsilon$ to see that
+\[ \sqrt{t/\epsilon} - \frac{t}{\epsilon\sqrt{t/\epsilon+1}} \leq 1
+\quad\implies\quad
+\sqrt{t} - \frac{t}{\sqrt{t+\epsilon}} \leq \sqrt\epsilon. \]
+By the functional calculus, $\|a^{1/2} - a(a+\epsilon)^{-1/2}\| \leq \sqrt\epsilon$ and similarly for $b$.
+
+Define
+\[ \alpha_\epsilon = \begin{pmatrix}
+   a & a^{1/2} y_\epsilon b^{1/2} \\
+   b^{1/2} y_\epsilon^* a^{1/2} & b
+\end{pmatrix} \in M_2(A) \]
+which is of the correct form.  We compare each entry of $\alpha_\epsilon$ to $\alpha$.  We have
+\begin{align*}
+\| a^{1/2} y_\epsilon b^{1/2} - x \|
+&= \| a (a+\epsilon)^{-1} \hat y b (b+\epsilon)^{-1} - a^{1/2}\hat y b^{1/2} \|   \\
+&\leq \| a (a+\epsilon)^{-1} \hat y b (b+\epsilon)^{-1} - a (a+\epsilon)^{-1} \hat y b^{1/2} \|
++ \| a (a+\epsilon)^{-1} \hat y b^{1/2} - a^{1/2}\hat y b^{1/2}\| \\
+&\leq \sqrt\epsilon\|\hat y\| \|a(a+\epsilon)^{-1}\| + \sqrt\epsilon\|\hat y\| \|b^{1/2}\|
+\leq \sqrt\epsilon(1+\|b\|^{1/2}).
+\end{align*}
+Thus $\alpha_\epsilon \to \alpha$ as $\epsilon\to 0$, which completes the proof.
+\end{proof}
+
 
 
 
