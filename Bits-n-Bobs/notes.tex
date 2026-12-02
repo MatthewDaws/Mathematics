@@ -63,8 +63,8 @@
 
 \section{Unions of cosets}
 
-This is a careful write-up of my question \cite{q1} at math\emph{overflow} together with the
-answer \cite{a1}.  The question is:
+This is a careful write-up of my question \cite{351764} at math\emph{overflow} together with the
+answer \cite{351846}.  The question is:
 
 \begin{quote}
 Let $G$ be a locally compact group, and let $K,L$ be cosets of $G$ (not assumed open or closed)
@@ -151,7 +151,7 @@ $\mathbb N\setminus A\in\mc U$.  Thus if $x\not\in H$ then $1+x\in H$, and as $\
 \mc U$ also $1\not\in H$.  Thus $H$ is proper, and $G$ is the union of $H$ and $1+H$, so $H$ has
 index $2$.
 
-It is well-known (see for example \cite{a2}) that there are $2^c$ ultrafilters on $\mathbb N$,
+It is well-known (see for example \cite{83540}) that there are $2^c$ ultrafilters on $\mathbb N$,
 and so there are (at least) $2^\mf{c}$ subgroups of index $2$ in $G$.  As $G$ bijects with
 $\mc P(\mathbb N)$ we have $|G| = 2^{\aleph_0} = \mf{c}$ and so $|\mc P(G)| = 2^{\mf{c}}$.
 Thus there are at most $2^{\mf{c}}$ subgroups of any index.
@@ -299,9 +299,9 @@ happen exactly when we can find $(n_i) \subseteq N, (h_i)\subseteq H$ with $n_i\
 h_i\rightarrow\infty$ and yet $n_ih_i\rightarrow e$.
 
 \begin{remark}
-It is implicitly claimed on page 10 of \cite{kt} that in this setting, the map from the outer
+It is implicitly claimed on page 10 of \cite{KT_Induced_Reps_Book} that in this setting, the map from the outer
 semidirect product $N \rtimes H$ to $G$ is an isomorphism of locally compact groups.  The following
-counter-example, from \cite{a3}, shows that this need not be the case.  Let $K$ be an infinite compact
+counter-example, from \cite{425559}, shows that this need not be the case.  Let $K$ be an infinite compact
 group and let $K_d$ be $K$ with the discrete topology, so $K\not=K_d$ as topological groups.  Let
 $G = K_d \times K$ the direct product of groups, so $G$ is locally compact.  Let $N = K_d \times \{e\}$
 a closed subgroup, and let $H = \{ (g,g) : g\in K \} \subseteq G$ the diagonal, which is also a closed,
@@ -317,7 +317,7 @@ $(g,h_i) \rightarrow (g,e)$ in $G$ but $(h_i,h_i) \not\rightarrow (e,e)$.  A sim
 to (\ref{sdp:6}), while in (\ref{sdp:4}) we see that $\pi\circ i$ does not have continuous inverse.
 \end{remark}
 
-In \cite{kt}, see page~9, in the locally compact case the Haar measure on $N \rtimes H$ is computed.
+In \cite{KT_Induced_Reps_Book}, see page~9, in the locally compact case the Haar measure on $N \rtimes H$ is computed.
 For each $h\in H$ the measure on $N$ given by $\lambda_N^h(E) = \lambda_N(\varphi(h)(E))$, for each Borel $E$,
 is left-invariant, and so there is $\delta(h)>0$ with $\lambda_N^h(E) = \delta(h) \lambda_N(E)$ for
 all $E$.  One can check that $\delta:H\rightarrow (\mathbb R^+, \times)$ is a continuous homomorphism,
@@ -509,7 +509,7 @@ In a Hilbert space, all closed subspaces are complemented, so $x$ is von Neumann
 
 \section{Well-supported elements}
 
-This definition is given in \cite[Definition~II.3.2.8]{blackadar_enc}.  An element $x$ in a $C^*$-algebra $A$ is \emph{well-supported} if $\sigma(x^*x) \setminus\{0\}$ is closed, that is, $\sigma(x^*x) \subseteq \{0\} \cup [\epsilon,\infty)$ for some $\epsilon>0$.  I haven't found an reference for elementary properties of such elements, so here give some elementary proofs, following Blackadar for the results.
+This definition is given in \cite[Definition~II.3.2.8]{Blackadar_OperatorAlgebrasBook}.  An element $x$ in a $C^*$-algebra $A$ is \emph{well-supported} if $\sigma(x^*x) \setminus\{0\}$ is closed, that is, $\sigma(x^*x) \subseteq \{0\} \cup [\epsilon,\infty)$ for some $\epsilon>0$.  I haven't found an reference for elementary properties of such elements, so here give some elementary proofs, following Blackadar for the results.
 
 As $\sigma(x^*x) \cup\{0\} = \sigma(xx^*)\cup\{0\}$, we see that $x$ is well-supported if and only if $x^*$ is.  Let $x$ be well-supported.  Define $f\colon [0,\infty) \to [0,1]$ by $f(0)=0$ and $f(t)=1$ for $t>0$.  Then $f$ is continuous on $\sigma(x^*x)$ and so by the continuous functional calculus, $p = f(x^*x)$ exists, and $p$ is a projection with $px^*x = x^*x = x^*xp$.
 
@@ -596,12 +596,12 @@ Finally, suppose \ref{prop:ws_closedrange:3} holds, so $|x^*|A|x^*|$ is closed.
 Apply the lemma with $r=2$ to conclude that $|x^*|^{1/2} \in \overline{|x^*|^2 C^*(|x^*|)} = \overline{|x^*| C^*(|x^*|) |x^*|} \subseteq \overline{|x^*|A|x^*|} = |x^*|A|x^*|$.  So there is $a\in A$ with $|x^*|^{1/2} = |x^*| a |x^*|$ and so $|x^*| (a |x^*|^2 a^*) |x^*| = |x^*|$ showing that $|x^*|$ is von Neumann regular, hence well-supported.  Again, this implies \ref{prop:ws_closedrange:4}.
 \end{proof}
 
-The above argument was inspired by \cite[Theorem~8]{hm}.  This paper \cite{hm} contains a little more about von Neumann regular elements, and following the citations will find similar papers.
+The above argument was inspired by \cite[Theorem~8]{HM_Gen_Invs}.  This paper \cite{HM_Gen_Invs} contains a little more about von Neumann regular elements, and following the citations will find similar papers.
 
 \begin{remark}
 We have tacitly worked with unital $C^*$-algebras, so we can smoothly apply the functional calculus.  The continuous functional calculus is constructed by using Gelfand theory applied to a normal element $x\in A$.  Then $C^*(1,x)$ is commutative and we find that it is isomorphic to $C(\sigma(x))$.  Then the map sending $x$ to the ``coordinate function'' $t \in C(\sigma(x))$ extends to polynomials, and by density, then to $C^*(1,x) \cong C(\sigma(x))$.  The inverse map is the continuous functional calculus.
 
-When $A$ is non-unital, we embed $A$ into $A^+$ the unitisation.  By construction, if $f \in C(\sigma(x))$ can be approximated by polynomials with zero constant term, then $f(x) \in A$ not $A^+$.  By the locally compact space version of the Stone--Weierstrass theorem, \cite[Corollary~V.8.3]{conway}, the collection of such $f$ is exactly $C_0(\sigma(x)\setminus\{0\})$.
+When $A$ is non-unital, we embed $A$ into $A^+$ the unitisation.  By construction, if $f \in C(\sigma(x))$ can be approximated by polynomials with zero constant term, then $f(x) \in A$ not $A^+$.  By the locally compact space version of the Stone--Weierstrass theorem, \cite[Corollary~V.8.3]{Conway_FunctionalAnalysisBook}, the collection of such $f$ is exactly $C_0(\sigma(x)\setminus\{0\})$.
 
 Hence $|x| = (x^*x)^{1/2} \in A$.  All of the continuous functions we apply to well-supported elements vanish at $0$ by construction, and so work in the non-unital case.  The same applies to the function we used in the proof of Lemma~\ref{lem:power_factorisation}.
 \end{remark}
@@ -609,7 +609,7 @@ Hence $|x| = (x^*x)^{1/2} \in A$.  All of the continuous functions we apply to w
 
 \subsection{Application to positive maps}
 
-Let $A$ be a C$^*$-algebra (often a von Neumann algebra) and let $\varphi \colon A \to A$ be a (completely) positive map.  We say that $\varphi$ is \emph{irreducible} if there is not a non-trivial projection $p$ (so $p\not=0, p\not=1$) with $\varphi(p) \leq M p$ for some $M>0$.  See \cite[Proposition~1]{F} for example, and references therein, for further details and motivation.
+Let $A$ be a C$^*$-algebra (often a von Neumann algebra) and let $\varphi \colon A \to A$ be a (completely) positive map.  We say that $\varphi$ is \emph{irreducible} if there is not a non-trivial projection $p$ (so $p\not=0, p\not=1$) with $\varphi(p) \leq M p$ for some $M>0$.  See \cite[Proposition~1]{Farenick_irreducible_pos_op_alg} for example, and references therein, for further details and motivation.
 
 \begin{lemma}
 Let $v\in A$ be positive and invertible, and let $e\in A$ be a non-trivial projection.  Then $x = vev$ is a well-supported element of $A$.  The projection $p$ associated to $x$, from Lemma~\ref{lem:ws_projs}, is non-trivial.
@@ -627,7 +627,7 @@ Let $v\in A$ be positive and invertible, let $\varphi\colon A\to A$ be positive,
 Let $\tilde A$ be reducible, say $\tilde A(e) \leq M e$ for some non-trivial projection $e$ and $M>0$.  By the lemma, $x=vev$ is positive and well-supported.  Let $p\in A$ be the projection associated to $x$ so $p$ is non-trivial.  As $x$ is well-supported, $\sigma(x^2) \subseteq \{0\} \cup [c^2,C^2]$ for some $0<c<C$, and so $\sigma(x) \subseteq \{0\} \cup [c,C]$.  Let $f(0)=0, f(t)=1$ for $t>0$, so by construction, $p = f(x)$.  As $cf(t) \leq t \leq Cf(t)$ for $t\in\sigma(x)$, we see that $c p \leq x \leq Cp$.  Then $\tilde A(e) \leq Me$ means $A(vev) \leq M vev$, so $A(p) \leq c^{-1} A(x) \leq c^{-1} M x \leq c^{-1}CM p$, in the first step using that $A$ is positive.  Thus $A$ is reducible.  Swapping the roles of $v$ and $v^{-1}$ shows that $A$ reducible implies $\tilde A$ reducible.
 \end{proof}
 
-This gives justification to the claim at the start of the proof of \cite[Proposition~4.3]{cgw}.  There we work with a finite-dimensional $C^*$-algebra, for which it is obvious that all elements are well-supported.  I thank Mateusz Wasilewski for correspondance which suggested the approach to proving Proposition~\ref{prop:twisting_irred} in the finite-dimensional case.
+This gives justification to the claim at the start of the proof of \cite[Proposition~4.3]{CGW_connect_QGraph}.  There we work with a finite-dimensional $C^*$-algebra, for which it is obvious that all elements are well-supported.  I thank Mateusz Wasilewski for correspondance which suggested the approach to proving Proposition~\ref{prop:twisting_irred} in the finite-dimensional case.
 
 
 
@@ -637,7 +637,7 @@ This gives justification to the claim at the start of the proof of \cite[Proposi
 
 \section{Inductive limits of Hilbert spaces}
 
-We use \cite[Chapter~XIV]{tak3} as a reference, though this is standard material (and I suspect the main result of this section is in the literature, if I knew where to look).  Let $(H_n)$ be a seqeuence of Hilbert spaces with $\iota_n\colon H_n \to H_{n+1}$ isometries.  Then $(H_n,\iota_n)$ is an \emph{inductive sequence of Hilbert spaces}.
+We use \cite[Chapter~XIV]{TakesakiIII} as a reference, though this is standard material (and I suspect the main result of this section is in the literature, if I knew where to look).  Let $(H_n)$ be a seqeuence of Hilbert spaces with $\iota_n\colon H_n \to H_{n+1}$ isometries.  Then $(H_n,\iota_n)$ is an \emph{inductive sequence of Hilbert spaces}.
 
 For $m\geq n$ define $\iota_{m,n} = \iota_{m-1} \circ \iota_{m-2} \circ\cdots\circ \iota_n$ an isometry $H_n \to H_m$, and set $\iota_{n,n} = 1_{H_n}$.  As it is easy to forget the convention, we note this:
 \[ \iota_{m,n} \colon H_n \hookrightarrow H_m \qquad (n\leq m). \]
@@ -758,7 +758,7 @@ For $m\geq n$ we have
 \end{align*}
 The first term is bounded away from $0$ and $\infty$, so we look at the term in brackets, which must be small for large $n$.
 
-We now make some remarks about \cite[Lemma~XIV.1.7]{tak3}, in particular giving a counter-example to one direction of this claim.  We start by looking at some elementary analysis results about infinite products, for which we follow the lecture notes \cite{leonard}, although we allow an infinite product to converge to $0$.
+We now make some remarks about \cite[Lemma~XIV.1.7]{TakesakiIII}, in particular giving a counter-example to one direction of this claim.  We start by looking at some elementary analysis results about infinite products, for which we follow the lecture notes \cite{leonard}, although we allow an infinite product to converge to $0$.
 
 \begin{lemma}\label{lem:cauchy_criterion}
 Let $(z_n)$ be a sequence in $\mathbb C$.  The following are equivalent:
@@ -799,7 +799,7 @@ Note that
 and so Lemma~\ref{lem:cauchy_criterion} shows that $\lim_n \prod_{i\leq n} (1+|a_n|)$ converges implies that $\lim_n \prod_{i\leq n} (1+a_n)$ converges (and is non-zero if $a_i\not=-1$ for all $i$).  If $\sum_n |a_n|$ converges, then by Proposition~\ref{prop:one_plus_inf_prod}, $\lim_n \prod_{i\leq n} (1+|a_i|)$ converges, and the result follows.
 \end{proof}
 
-We now come to one direction of \cite[Lemma~XIV.1.7]{tak3}.
+We now come to one direction of \cite[Lemma~XIV.1.7]{TakesakiIII}.
 
 \begin{proposition}
 Let $(\xi_n)$ be a sequence in $H$, and set $u_n = \xi_1 \otimes\cdots\otimes \xi_n$ for each $n$.  If $\lim_n \|u_n\| = \lim_n \prod_{i\leq n} \|\xi_i\|$ converges and is non-zero, and $\sum_n |1-(\xi_n|\xi_0)| < \infty$, then $(u_n)$ converges in the infinite tensor product.
@@ -854,7 +854,7 @@ and so for $m \geq n$,
 &= \Big| \prod_{i=1}^n a_i - \prod_{i=1}^m a_i \Big|
 = \Big| \prod_{i=1}^n a_i \Big| \Big| 1 - \prod_{i=n+1}^m a_i \Big|.
 \end{align*}
-As $\lim_n \prod_{i\leq n} a_i$ converges, this is arbitrarily small if $n$ is large enough.  So the sequence $(\xi_1\otimes\cdots\otimes\xi_n)$ converges in the infinite tensor product.  However, $\sum_n |1-(\xi_n|\xi_0)| = \sum_n |1-a_n|$ diverges, contrary to \cite[Lemma~XIV.1.7]{tak3}.
+As $\lim_n \prod_{i\leq n} a_i$ converges, this is arbitrarily small if $n$ is large enough.  So the sequence $(\xi_1\otimes\cdots\otimes\xi_n)$ converges in the infinite tensor product.  However, $\sum_n |1-(\xi_n|\xi_0)| = \sum_n |1-a_n|$ diverges, contrary to \cite[Lemma~XIV.1.7]{TakesakiIII}.
 
 \medskip
 
@@ -879,7 +879,7 @@ How can we decide if a ``bracketting'' is valid?  After some thought, I can up w
 When the binary operation is associative, $a(bc) = (ab)c$, any way of associating $n$ applications of the binary product gives the same answer.
 \end{proposition}
 \begin{proof}
-We follow the proof Dubuque, \cite{bd}.
+We follow the proof Dubuque, \cite{21711}.
 % To make the following proof totally correct, we shall first transform our string $X$ by changing any occurrence of two variables, say $a_i a_{i+1}$, by $(a_i)(a_{i+1})$.  This of course is still a valid bracketting, even if it includes redundant brackets.  
 Say that a choice of parentheses is in \emph{(right associated) normal form} when it's of the form $a_1 (a_2 \cdots (a_{n-1}a_n) \cdots)$, for example, $a(b(cd))$.  We will show, only using the associativity assumption, that any bracketing of $n$ operands can be transformed to one that is in normal form.  The proof is by (total) induction on $n = \ell(X)$ where $X$ is the expression which has $n$ operands.
 
@@ -926,7 +926,7 @@ Starting with a bracketted expression and producing a binary tree is similar: we
 In this way we obtain a bijection between binary trees with $n$ leaves and valid bracket expressions involving $n$ variables.
 
 A \emph{Dyck word} is a string of $n$ $x$s and $n$ $y$s so that no initial substring ever contains more $y$s than $x$s.  E.g. $xxyy$ or $xyxy$ are the two valid words with $n=2$.  If we think of $x$ as ``('' and $y$ as ``)'' then such words are exactly all the strings of matched pairs of brackets: (()) or ()() in the $n=2$ case.
-There is a (non-obvious) bijection between such words and binary trees with $n+1$ leaves.  We follow \cite{mvl}.
+There is a (non-obvious) bijection between such words and binary trees with $n+1$ leaves.  We follow \cite{3062489}.
 
 Any Dyck word $X$ of length $2(n+1)$ (thought of as a bracket match) starts with ``('', so find the matching ``)'' and let $Y$ be the length $2i$ string between these two brackets, and $Z$ the remainder, of length $2(n-i)$, so $X = (Y)Z$.  Notice $i=0$ and $i=n$ are allowed.  This gives a recursive formula for the number of Dyck words,
 \[ C_{n+1} = \sum_{i=0}^n C_i C_{n-i}, \]
@@ -949,7 +949,7 @@ We now consider the $n=3$ case:
 \end{enumerate}
 Notice the pattern: the first Dyck word is enclosed in further brackets, while the second Dyck word is simply appended.
 
-As described in \cite{mvl} there is another way to see this: start with a bracketting of $n+1$ variables, add a symbol ``$*$'' when we apply the binary product, delete the variables, add outer brackets.  E.g.\@ $((ab)c)d \to ((a*b)*c)*d \to (((*)*)*)$ or $(ab)(cd) \to (a*b)*(c*d) \to ((*)*(*))$.  Now delete the closing brackets, and then replace the ``*''s by a closing bracket.  So $(((*)*)*) \to ((()))$ and $((*)*(*)) \to (())()$.
+As described in \cite{3062489} there is another way to see this: start with a bracketting of $n+1$ variables, add a symbol ``$*$'' when we apply the binary product, delete the variables, add outer brackets.  E.g.\@ $((ab)c)d \to ((a*b)*c)*d \to (((*)*)*)$ or $(ab)(cd) \to (a*b)*(c*d) \to ((*)*(*))$.  Now delete the closing brackets, and then replace the ``*''s by a closing bracket.  So $(((*)*)*) \to ((()))$ and $((*)*(*)) \to (())()$.
 
 The operation of adding a ``$*$'' is the same as highlighting the internal nodes of the tree:
 \[
@@ -1011,41 +1011,110 @@ Deleting the root node and splitting the tree corresponds to deleting the ``top 
 
 
 
-\begin{thebibliography}{aa}
 
-\bibitem{blackadar_enc} B.~E. Blackadar, {\it Operator algebras}, Encyclopaedia of Mathematical Sciences Operator Algebras and Non-commutative Geometry, 122 III, Springer, Berlin, 2006; MR2188261
+\clearpage
+\section{Positive block matrices}
 
-\bibitem{conway} J.~B. Conway, {\it A course in functional analysis}, second edition, 
-Graduate Texts in Mathematics, 96, Springer, New York, 1990; MR1070713
+The following is ``well-known'' but I struggle to find a proof in the literature.
 
-\bibitem{cgw} K. Courtney, P. Ganesan, M. Wasilewski, Connectivity for quantum graphs via quantum adjacency operators, arXiv:2505.22519v1 [math.OA]
+\begin{theorem}
+Let $M$ be a von Neumann algebra, and let $a,b\geq 0$ in $M$.  For $x\in M$ we have that
+\[ \begin{pmatrix} a & x \\ x^* & b \end{pmatrix} \geq 0
+\quad\iff\quad x=a^{1/2}yb^{1/2}\text{ for some contraction }y\in M. \]
+\end{theorem}
 
-\bibitem{q1} Matthew Daws, Empty interior of union of cosets?, 
-   \url{https://mathoverflow.net/q/351764}
+Notice that if a block $2\times 2$ matrix is positive, it must be self-adjoint, and the upper-left and bottom-right entries must be positive.
 
-\bibitem{bd} Bill Dubuque, How does one actually show from associativity that one can drop parentheses?, \url{https://math.stackexchange.com/q/21711} (version: 2022-02-20)
+When $M$ is a matrix algebra, this is shown in \cite[Proposition~1.3.2]{Bhatia_PD_Matrix_Book} though the proof is only really a sketch.  It is part of \cite[Exercise~IX.1.12]{TakesakiII}.\footnote{Indeed, I wish I have read the exercise more closely earlier, as the way it is structured gives a hint to the argument I present here.}
 
-\bibitem{F} D.~R. Farenick, Irreducible positive linear maps on operator algebras, Proc. Amer. Math. Soc. {\bf 124} (1996), no.~11, 3381--3390; MR1340385
+\begin{proof}[Proof of ``if'' clause]
+We observe that when $x = a^{1/2}yb^{1/2}$,
+\[ \begin{pmatrix} a & x \\ x^* & b \end{pmatrix}
+= \begin{pmatrix} a^{1/2} & 0 \\ 0 & b^{1/2} \end{pmatrix}
+\begin{pmatrix} 1 & y \\ y^* & 1 \end{pmatrix}
+\begin{pmatrix} a^{1/2} & 0 \\ 0 & b^{1/2} \end{pmatrix}. \]
+The central matrix is positive iff $\|y\|\leq 1$, because
+\[ \begin{pmatrix} 1 & y \\ y^* & 1 \end{pmatrix}
+= \begin{pmatrix} 1 & y \\ y^* & y^*y \end{pmatrix}
++ \begin{pmatrix} 0 & 0 \\ 0 & 1-y^*y \end{pmatrix}
+= \begin{pmatrix} 1 & 0 \\ y^* & 0 \end{pmatrix} \begin{pmatrix} 1 & y \\ 0 & 0 \end{pmatrix}
++ \begin{pmatrix} 0 & 0 \\ 0 & 1-y^*y \end{pmatrix}, \]
+so if $1-y^*y\geq 0$, the left matrix is positive, with converse following from
+\[ \begin{pmatrix} 0 & 0 \\ 0 & 1-y^*y \end{pmatrix}
+= \begin{pmatrix} 0 & 0 \\ y^* & -1 \end{pmatrix}
+\begin{pmatrix} 1 & y \\ y^* & 1 \end{pmatrix}
+\begin{pmatrix} 0 & y \\ 0 & -1 \end{pmatrix}. \]
+I learnt about this trick from \cite{CE_injectivity}.
+\end{proof}
 
-\bibitem{hm} R.~E. Harte and M. Mbekhta, On generalized inverses in $C^*$-algebras, Studia Math. {\bf 103} (1992), no.~1, 71--77; MR1184103
+A similar matrix argument can show the converse with $a,b$ are invertible, and I wondered if a functional calculus argument would show the result in general, but I couldn't get this to work.  We need the following lemma.
 
-\bibitem{kt} E. Kaniuth\ and\ K. F. Taylor, {\it Induced representations of locally compact groups}, Cambridge Tracts in Mathematics, 197, Cambridge University Press, Cambridge, 2013. MR3012851
+\begin{lemma}
+Let $H,K$ be Hilbert spaces, and let $\alpha \colon H\times K \to \mathbb C$ be a sesquilinear map (linear in the second variable) which is bounded in the sense that for some $M>0$ we have $|\alpha(\xi,\eta)| \leq M \|\xi\| \|\eta\|$ for $\xi\in H, \eta\in K$.  There is $T\in\mc B(K,H)$ with $\alpha(\xi,\eta) = (\xi|T(\eta))$ for each $\xi,\eta$, and with $\|T\|\leq M$.
+\end{lemma}
+\begin{proof}
+For each $\xi\in H$ the map $K\to\mathbb C; \eta\mapsto \alpha(\xi,\eta)$ is linear and bounded, so by Riesz--Fréchet there is a unique $S(\xi) \in K$ with $(S(\xi)|\eta) = \alpha(\xi,\eta)$ for each $\eta$.  For $\xi_1,\xi_2\in H, \lambda\in\mathbb C$ we have
+\[ (S(\xi_1)+\lambda S(\xi_2)|\eta) = (S(\xi_1)|\eta) + \overline\lambda (S(\xi_2)|\eta)
+= \alpha(\xi_1,\eta) + \overline\lambda \alpha(\xi_2,\eta)
+= \alpha(\xi_1+\lambda\xi_2,\eta) \qquad (\eta\in K), \]
+and so by uniqueness, $S$ is linear.  Then $\|S(\xi)\|^2 = (S(\xi)|S(\xi)) = \alpha(\xi,S(\xi)) \leq M \|\xi\| \|S(\xi)\|$ and so $\|S(\xi)\| \leq M \|\xi\|$, thus $S$ is bounded.  Setting $T = S^*$ completes the proof.
+\end{proof}
 
-\bibitem{leonard} I. Leonard, ``MATH 324 Summer 2012'' lecture notes, available at \url{https://www.math.ualberta.ca/~isaac/math324/s12/zeta.pdf}
+We now show the harder direction of the theorem.
 
-\bibitem{a2} Brian M. Scott (\url{https://math.stackexchange.com/users/12042/brian-m-scott}), The set of ultrafilters on an infinite set is uncountable, \url{https://math.stackexchange.com/q/83540}
+\begin{proof}[Proof of ``only if'' clause]
+Let $M \subseteq\mc B(H)$ for some Hilbert space $H$.
+The block matrix is positive if and only if
+\[ (\xi|a(\xi)+x(\eta)) + (\eta|x^*(\xi)+b(\eta))
+= (\xi|a(\xi)) + (\eta|b(\eta)) + (\xi|x(\eta)) + (\eta|x^*(\xi))
+\geq 0 \qquad (\xi,\eta\in H). \]
+Replacing $\xi$ by $e^{i\theta}\xi$, this is equivalent to
+\[ \|a^{1/2}\xi\|^2 + \|b^{1/2}\eta\|^2
+\geq -e^{-i\theta}(\xi|x\eta) - e^{i\theta}\overline{(\xi|x\eta)}
+\qquad (\xi,\eta\in H, \theta\in\mathbb R). \]
+By choice of $\theta$ this is equivalent to
+\[ \|a^{1/2}\xi\|^2 + \|b^{1/2}\eta\|^2
+\geq 2 |(\xi|x\eta)|
+\qquad (\xi,\eta\in H). \]
+Now replace $\xi$ by $t\xi$ for $t \geq 0$ to get
+\[ t^2 \|a^{1/2}\xi\|^2 - 2t|(\xi|x\eta)| + \|b^{1/2}\eta\|^2
+\geq 0 \qquad (\xi,\eta\in H). \]
+Consider the quadratic $\alpha t^2 -2\beta t + \gamma$ and suppose this is everywhere positive.  Either $\alpha=0$, so also $\beta=0$, or otherwise $0 \leq t^2 - 2t\beta/\alpha + \gamma/\alpha = (t-\beta/\alpha)^2 + \gamma/\alpha - \beta^2/\alpha^2$, and so $\alpha\gamma \geq \beta^2$.  Thus
+\[ |(\xi|x\eta)|^2 \leq \|a^{1/2}\xi\|^2  \|b^{1/2}\eta\|^2
+\qquad (\xi,\eta\in H). \]
 
-\bibitem{tak3} M. Takesaki, {\it Theory of operator algebras. III}, Encyclopaedia of Mathematical Sciences Operator Algebras and Non-commutative Geometry, 127 8, Springer, Berlin, 2003; MR1943007
+Let $H_0 = \overline{\im}(a^{1/2})$ and $H_1 = \overline{\im}(b^{1/2})$ with the subspace norm from $H$.  We have established that
+\[ \alpha(\xi', \eta') = (\xi|x\eta)
+\qquad (\xi' = a^{1/2}\xi \in \im(a^{1/2}), \eta' = b^{1/2}\eta \in \im(b^{1/2})) \]
+is a contractive sesquilinear form.  By continuity, $\alpha$ extends to a contractive sesquilinear form on $H_0\times H_1$.  By the lemma, there is a contraction $z\colon H_1 \to H_0$ with $(a^{1/2}\xi|zb^{1/2}\eta) = \alpha(a^{1/2}\xi, b^{1/2}\eta) = (\xi|x\eta)$ for $\xi, \eta\in H$.  Extend $z$ to a map $y\colon H\to H$ by composing with the inclusion $H_0 \to H$, and letting $y$ be zero on $H_1^\perp$.  Recall (see Lemma~\ref{lem:hilb_basic}) that $\overline{\im}(a^{1/2}) = (\ker a^{1/2})^\perp = (\ker a)^\perp$, so $H_1^\perp = \ker b^{1/2}$.
 
-\bibitem {mvl} Marc van Leeuwen, Catalan numbers: bijection between applications of a binary operator and Dyck words., \url{https://math.stackexchange.com/q/3062489} (version: 2019-02-07)
+Thus, for $\xi,\eta\in H$ we have $(\xi|a^{1/2}yb^{1/2}\eta) = (\xi|x\eta)$ and so $x = a^{1/2}yb^{1/2}$ with $y$ a contraction.  It remains to show that $y\in M$, equivalently, that $y$ commutes with every $u\in M'$.  Let $\xi\in H$ and decompose as $\xi = \xi_1 \oplus \alpha \in H_1 \oplus H_1^\perp = \overline{\im}(b^{1/2}) \oplus \ker(b)$.  As $b\in M$ we have that $u(\ker b) \subseteq \ker b$ and $u(H_1) \subseteq H_1$. So $y u (\xi) = y(u\xi_1 + u\alpha) = yu(\xi_1)$ and $uy(\xi) = uy(\xi_1)$.  Similarly given $\eta\in H$ write $\eta = \eta_0 \oplus \beta \in H_0 \oplus H_0^\perp$ so that $u^*(\beta)\in H_0^\perp, u^*(\eta_0) \in H_0$, and hence
+\begin{align*}
+(\eta|uy(\xi)) &= (u^*(\eta_0) + u^*(\beta) | y(\xi_1)) = (\eta_0|uy(\xi_1)), \\
+(\eta|yu(\xi)) &= (\eta_0 + \beta | yu(\xi_1)) = (\eta_0 | yu(\xi_1) ).
+\end{align*}
+It show that $uy = yu$ on $H$ it hence suffices to show, by density of $\im(a^{1/2})$ in $H_0$, and so forth, that
+\[ (a^{1/2}\xi|(uy-yu)b^{1/2}\eta) = 0 \qquad (\xi,\eta\in H). \]
+However, this follows from a simple calculation, using that $u\in M'$:
+\[ (a^{1/2}\xi|uyb^{1/2}\eta) = (\xi| u a^{1/2}yb^{1/2}\eta)
+=(\xi|u x\eta) = (\xi|x u\eta)
+=(\xi|a^{1/2}yb^{1/2} u\eta)
+= (a^{1/2}\xi|yub^{1/2}\eta). \]
+Thus $y\in M$ as required.
+\end{proof}
 
-\bibitem{a1} YCor (\url{https://mathoverflow.net/users/14094/ycor}), Empty interior of union of cosets?,
-   \url{https://mathoverflow.net/q/351846}
+\begin{example}
+Let $A=C[0,1]$ considered as a $C^*$-algebra, so $M_2(A) \cong C([0,1], \mathbb M_2)$.  Let $a=b=t$ the coordinate function, so the block matrix is positive in $M_2(A)$ if and only if $|x(t)|\leq t$ for each $t\in [0,1]$.  However, there might fail to be a $y\in A$ with $x = ty$.
 
-\bibitem{a3} YCor (\url{https://mathoverflow.net/users/14094/ycor}), Topological semi-direct products of groups,
-   \url{https://mathoverflow.net/q/425559}
+For example, set $x(t) = t\sin(1/t)$ for $t>0$, and $x(0)=0$.  Then $x$ is continuous, and $|x(t)| \leq t$ for each $t\in [0,1]$.  However, if $x = ty$ then $y(t) = \sin(1/t)$ for $t>0$ and there is no choice of $y(0)$ making a continuous function.
 
-\end{thebibliography}
+Hence the result may fail in a $C^*$-algebra.  I wonder if an approximate version might hold?
+\end{example}
 
+
+
+
+\bibliographystyle{plain}
+\bibliography{notes.bib}
 
 \end{document}
